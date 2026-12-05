@@ -1,0 +1,148 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+<title>Privacy policy · Miu</title>
+<meta name="description" content="What Miu keeps on your computer, what leaves it and when, and how to delete it. Plain words, no surprises.">
+<meta name="theme-color" content="#f4efe6">
+<link rel="icon" type="image/png" sizes="32x32" href="images/icon-32.png">
+<link rel="apple-touch-icon" sizes="180x180" href="images/icon-180.png">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Fraunces:opsz,wght,SOFT@9..144,400..600,0..100&family=Geist:wght@400..600&family=Noto+Sans+Malayalam:wght@600&display=swap" rel="stylesheet">
+<link rel="stylesheet" href="doc.css">
+</head>
+<body>
+
+<header class="top">
+  <a class="wordmark" href="./"><img src="images/icon-180.png" width="34" height="34" alt="">miu</a>
+  <nav><a href="./">Back to home</a></nav>
+</header>
+
+<main class="doc">
+  <h1>Privacy policy</h1>
+  <p class="updated">Last updated 3 December 2026 · applies to the Miu desktop app (version 1.1 and later) and this website</p>
+
+  <section class="summary" aria-labelledby="short">
+    <h2 id="short">The short version</h2>
+    <ul>
+      <li>Your journal (meals, water, sleep, mood, money, medicines, notes) is stored <strong>on your computer, encrypted</strong>.</li>
+      <li>Miu has <strong>no ads, no analytics and no tracking</strong>. We don't sell or share your data.</li>
+      <li>Nothing leaves your computer unless you turn on a feature that needs it: Gemini, spoken replies, Telegram, Google Calendar, or cloud sync. Each one is described below.</li>
+      <li>Cloud sync is <strong>end-to-end encrypted</strong>. Our server stores data it cannot read.</li>
+      <li>You can delete everything, on your computer and in the cloud, at any time.</li>
+    </ul>
+  </section>
+
+  <nav class="toc" aria-label="Contents">
+    <ol>
+      <li><a href="#device">What stays on your computer</a></li>
+      <li><a href="#watch">What Miu notices</a></li>
+      <li><a href="#leaves">What leaves, and when</a></li>
+      <li><a href="#google">Google Calendar</a></li>
+      <li><a href="#sync">Cloud sync and your account</a></li>
+      <li><a href="#website">This website</a></li>
+      <li><a href="#delete">Deleting your data</a></li>
+      <li><a href="#other">Children, changes, contact</a></li>
+    </ol>
+  </nav>
+
+  <h2 id="device">1. What stays on your computer</h2>
+  <p>Everything you tell Miu, and everything it works out for you, is saved in the app's data folder on your computer:</p>
+  <ul>
+    <li>your name, what Miu calls you, and the body details you give for calorie and water goals (sex, birth year, height, weight);</li>
+    <li>your day journal: meals and calories, water, sleep, mood, workouts, medicines, reminders, notes and time blocks;</li>
+    <li>your money: accounts, balances, transactions, budgets, bills, and money lent or borrowed;</li>
+    <li>your settings, and the conversation history with your companion.</li>
+  </ul>
+  <p>This file is <strong>encrypted</strong> with a key kept in your operating system's keychain (the macOS Keychain, or Windows' built-in data protection). Keys and tokens you add (Gemini, Telegram, Google) are encrypted the same way and are never shown back in the app.</p>
+  <p>You can lock the dashboard with a PIN, and it locks itself after a few quiet minutes. Daily backups are saved to a folder you choose on your computer. Once you set a PIN, those backups are encrypted too; without a PIN they are plain files, so keep that folder private.</p>
+
+  <h2 id="watch">2. What Miu notices</h2>
+  <ul>
+    <li><strong>Idle time.</strong> Every 15 seconds Miu asks your operating system how long it has been since you last used the keyboard or mouse. It does not record what you type or where you click. That number is how reminders count screen time instead of clock time.</li>
+    <li><strong>The microphone</strong> is used only while you hold or press the mic button to talk to your companion.</li>
+    <li><strong>The camera</strong> is never used.</li>
+    <li><strong>Which app is in front</strong>, only if you turn on screen-time categories. Miu reads the app's name (for example "Chrome" or "Slack") to sort your hours into work, social, entertainment and so on. It never reads window titles, web pages, documents or keystrokes. This stays on your computer.</li>
+  </ul>
+
+  <h2 id="leaves">3. What leaves your computer, and when</h2>
+  <p>These features send data to another company's service. Each is optional, and none is on until you set it up (spoken replies are the exception: they are on by default and can be turned off).</p>
+  <div class="table-wrap">
+    <table>
+      <thead><tr><th>Feature</th><th>What is sent, and to whom</th><th>How to stop it</th></tr></thead>
+      <tbody>
+        <tr>
+          <td>Gemini AI</td>
+          <td>When you speak, type, or send a photo to your companion, that message, voice note or photo goes to <strong>Google's Gemini API</strong> using your own API key, so it can be turned into journal entries. With it, Miu sends a little context so the advice fits you: your age, sex, weight, goal and today's calories. Use is billed to your key and covered by <a href="https://ai.google.dev/gemini-api/terms" rel="noopener">Google's Gemini API terms</a>. On Google's free tier, Google may use what you send to improve its products.</td>
+          <td>Remove the key in Settings → Integrations. Reminders and manual tracking keep working.</td>
+        </tr>
+        <tr>
+          <td>Spoken replies</td>
+          <td>Everything your companion says aloud is pre-recorded and plays offline. Nothing you say or write is sent anywhere to be read aloud: replies that aren't pre-recorded (such as Gemini's answers) are only shown as text.</td>
+          <td>Turn off Voice &amp; sounds in Settings → Companion.</td>
+        </tr>
+        <tr>
+          <td>Telegram bot</td>
+          <td>If you connect a bot you created, messages, voice notes and photos you send it travel through <strong>Telegram's servers</strong> to the app on your computer, and replies go back the same way. What you send is then handled like any other message (including Gemini, above). See <a href="https://telegram.org/privacy" rel="noopener">Telegram's privacy policy</a>.</td>
+          <td>Disconnect the bot in Settings → Integrations.</td>
+        </tr>
+        <tr>
+          <td>Google Calendar</td>
+          <td>See <a href="#google">section 4</a>.</td>
+          <td>Disconnect in Settings → Integrations.</td>
+        </tr>
+        <tr>
+          <td>Cloud sync</td>
+          <td>End-to-end encrypted copies of your journal, stored with our sync provider. See <a href="#sync">section 5</a>.</td>
+          <td>Settings → Account &amp; sync.</td>
+        </tr>
+      </tbody>
+    </table>
+  </div>
+  <p>The Miu installers are hosted on GitHub, so downloading Miu goes through GitHub. The app itself has no update check and no "phone home".</p>
+
+  <h2 id="google">4. Google Calendar</h2>
+  <p>Calendar is off until you connect it, and it asks Google for <strong>read-only</strong> access (<code>calendar.readonly</code>). Miu cannot create, change, delete or send anything in your Google account. Miu does not access your Gmail.</p>
+  <p>Miu reads your upcoming and recent events so they appear as time blocks in your day, so it can give you a heads-up before a meeting, and so reminders can stay quiet during meetings if you ask.</p>
+  <p>What Miu takes from your calendar (an event's title and time) is stored in your journal like anything else, so it is encrypted on your computer and, if you use sync, end-to-end encrypted in the cloud. Your Google sign-in token is encrypted in your system keychain.</p>
+  <p>Miu's use and transfer of information received from Google APIs adheres to the <a href="https://developers.google.com/terms/api-services-user-data-policy" rel="noopener">Google API Services User Data Policy</a>, including the Limited Use requirements. We don't use Google data for advertising, don't sell it, don't let people read it, and don't use it to train AI models.</p>
+  <p>You can disconnect in Settings → Integrations, or remove Miu's access at any time from <a href="https://myaccount.google.com/permissions" rel="noopener">your Google Account permissions</a>.</p>
+
+  <h2 id="sync">5. Cloud sync and your account</h2>
+  <p>Sync is optional. You only need an account if you want Miu on more than one computer.</p>
+  <h3>Your account</h3>
+  <p>You sign up with an email and password, or with Google (which shares only your email address, name and profile picture). Accounts are run by our provider, <a href="https://supabase.com/privacy" rel="noopener">Supabase</a>, which stores your email, a securely hashed password if you use one, and sign-in times. Sign-up and password-reset codes are sent to your email.</p>
+  <h3>Your data, end-to-end encrypted</h3>
+  <ul>
+    <li>When you turn sync on, your computer makes a secret key. Every record is encrypted with it (AES-256-GCM) <strong>before it leaves your computer</strong>.</li>
+    <li>That key is locked with a <strong>sync passphrase</strong> that only you know. The locked copy is stored in the cloud so your other computers can unlock it with the same passphrase.</li>
+    <li>The server stores only scrambled records and random-looking record IDs, plus when each was last changed and roughly how large it is. It cannot see a meal, an amount, a date or a name, and nothing on the server tries to.</li>
+    <li>You also get a <strong>recovery code</strong>. If you lose both the passphrase and the recovery code, nobody, including us, can unlock your cloud data. The copy on your computers is unaffected.</li>
+  </ul>
+  <h3>Telegram and Calendar with sync</h3>
+  <p>With sync on, these run on one computer only, so your bot doesn't answer twice and an event isn't logged twice. What they add is synced, encrypted, like everything else.</p>
+
+  <h2 id="website">6. This website</h2>
+  <p>This site uses no cookies, no analytics and no tracking scripts. It is served by Cloudflare, and its fonts are loaded from Google Fonts, so both see the ordinary details any web server sees, such as your IP address and browser. Download links go to GitHub.</p>
+
+  <h2 id="delete">7. Deleting your data</h2>
+  <ul>
+    <li><strong>On your computer:</strong> uninstall Miu and delete its data folder, named <code>Miu</code> (on a Mac, in <code>~/Library/Application Support</code>; on Windows, in <code>%APPDATA%</code>), plus any backup folder you chose.</li>
+    <li><strong>In the cloud:</strong> in Settings → Account &amp; sync, choose <em>Delete cloud data</em> to erase the synced copy, or <em>Delete account</em> to erase the copy and the account itself. This happens straight away and cannot be undone. Your computers keep their own copy.</li>
+    <li><strong>With other services:</strong> remove your Gemini key in Google AI Studio, delete your bot with @BotFather, and revoke Google access from your Google Account permissions.</li>
+  </ul>
+
+  <h2 id="other">8. Children, changes and contact</h2>
+  <p>Miu is not made for children under 13, and we don't knowingly collect data from them.</p>
+  <p>If this policy changes, we'll update the date at the top and describe what changed in the app's release notes. A change that sends more data anywhere will always be something you have to turn on.</p>
+  <p>Questions or requests about your data: email <a href="mailto:promptmallu@gmail.com">promptmallu@gmail.com</a>. We'll reply within 30 days, usually much sooner.</p>
+</main>
+
+<footer>
+  <div class="in"><span>© 2026 Miu. Made with chaya, in Kerala.</span><a href="./">Home</a></div>
+</footer>
+
+</body>
+</html>
